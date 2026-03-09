@@ -1,0 +1,37 @@
+{
+  "id": 101,
+  "full_name": "John Smith",
+  "email": "john.smith@example.com",
+  "phone_number": "+1-555-123-4567",
+  "avatar_url": "https://example.com/avatars/john_smith.png",
+  "bio": "Experienced Math and Physics teacher with 10 years of teaching in online and offline classrooms.",
+  "expertise_subjects": ["Mathematics", "Physics"],
+  "qualifications": ["B.Sc. Physics", "M.Sc. Mathematics", "PhD in Education"],
+  "total_courses": 12,
+  "course_ids": [201, 202, 203],
+  "enrolled_students_count": 350,
+  "average_rating": 4.8,
+  "availability_schedule": [
+    {
+      "datetime": "2026-01-05T10:00:00",
+      "course_id": 201,
+      "course_title": "Physics 101"
+    },
+    {
+      "datetime": "2026-01-05T14:00:00",
+      "course_id": 202,
+      "course_title": "Mathematics 101"
+    },
+    {
+      "datetime": "2026-01-06T09:00:00",
+      "course_id": 203,
+      "course_title": "Chemistry 101"
+    }
+  ],
+  "hire_date": "2018-06-15T09:00:00Z",
+  "achievements": [
+    "Best Online Teacher Award 2021",
+    "Published 3 educational papers in Physics"
+  ],
+  "languages_spoken": ["English", "Spanish"]
+}

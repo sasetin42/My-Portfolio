@@ -1,0 +1,30 @@
+
+-- Get all courses
+GET /courses
+
+--get course DETAILS
+GET /course/1 (expanded)
+
+--get module of the course
+GET /course/1/modules
+
+--get lessons of the module
+GET /modules/1/lessons
+
+-- GET TEACHERS DETAILS
+GET /teacher/11
+
+-- Enroll a student in a course
+
+Request:
+POST /courses/2/enroll
+Body: { "student_id": 201 }
+
+--response: 
+{
+  "success": true,
+  "course_id": 2,
+  "student_id": 201,
+  "enrolled_at": "2025-02-10T10:00:00Z",
+  "status": "open"
+}

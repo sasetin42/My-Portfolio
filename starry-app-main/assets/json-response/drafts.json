@@ -1,0 +1,93 @@
+[
+  {
+    "course_id": 1,
+    "title": "English Grammar",
+    "category": "English",
+    "description": "Learn the fundamentals of English grammar for writing and communication.",
+    "teacher_id": 101,
+    "header_url": "https://example.com/headers/john_smith_header.png",
+    "capacity": 30,
+    "enrolled_count": 30,
+    "status": "full",
+    "price": 49.99,
+    "currency": "points"
+  },
+  {
+    "course_id": 2,
+    "title": "World Literature",
+    "category": "English",
+    "description": "Explore classic and modern literature from around the world.",
+    "teacher_id": 102,
+    "header_url": "https://example.com/headers/jane_doe_header.png",
+    "capacity": 40,
+    "enrolled_count": 27,
+    "status": "open",
+    "price": 59.99,
+    "currency": "points"
+  },
+  {
+    "course_id": 3,
+    "title": "Algebra Basics",
+    "category": "Math",
+    "description": "Learn fundamental algebra concepts and problem-solving techniques.",
+    "teacher_id": 101,
+    "header_url": "https://example.com/headers/john_smith_header.png",
+    "capacity": 25,
+    "enrolled_count": 20,
+    "status": "open",
+    "price": 39.99,
+    "currency": "points"
+  },
+  {
+    "course_id": 4,
+    "title": "Painting 101",
+    "category": "Arts",
+    "description": "Introduction to painting techniques and color theory.",
+    "teacher_id": 102,
+    "header_url": "https://example.com/headers/jane_doe_header.png",
+    "capacity": 20,
+    "enrolled_count": 15,
+    "status": "open",
+    "price": 29.99,
+    "currency": "points"
+  },
+  {
+    "course_id": 5,
+    "title": "Biology Fundamentals",
+    "category": "Science",
+    "description": "Learn the basics of biology including cells, genetics, and ecosystems.",
+    "teacher_id": 102,
+    "header_url": "https://example.com/headers/jane_doe_header.png",
+    "capacity": 35,
+    "enrolled_count": 27,
+    "status": "open",
+    "price": 59.99,
+    "currency": "points"
+  },
+  {
+    "course_id": 6,
+    "title": "World History",
+    "category": "Political",
+    "description": "Understand the major events and movements that shaped the world.",
+    "teacher_id": 102,
+    "header_url": "https://example.com/headers/jane_doe_header.png",
+    "capacity": 40,
+    "enrolled_count": 30,
+    "status": "open",
+    "price": 49.99,
+    "currency": "points"
+  },
+  {
+    "course_id": 7,
+    "title": "Economics Basics",
+    "category": "Political",
+    "description": "Introduction to economics and how markets work.",
+    "teacher_id": 102,
+    "header_url": "https://example.com/headers/jane_doe_header.png",
+    "capacity": 30,
+    "enrolled_count": 25,
+    "status": "open",
+    "price": 54.99,
+    "currency": "points"
+  }
+]
