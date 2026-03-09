@@ -1,0 +1,50 @@
+[
+  {
+    "id": 101,
+    "full_name": "John Smith",
+    "avatar_url": "assets/images/course/avatar/profile-teacher-2.jpg",
+    "bio": "Experienced English teacher specializing in grammar and writing.",
+    "rating": 4.5,
+    "courses_count": 2
+  },
+  {
+    "id": 102,
+    "full_name": "Aldrin Pasno",
+    "avatar_url": "assets/images/course/avatar/profile-teacher-3.jpg",
+    "bio": "Conversational English expert, helping students speak confidently.",
+    "rating": 4.7,
+    "courses_count": 1
+  },
+  {
+    "id": 101,
+    "full_name": "Mr. Jay Cruz",
+    "avatar_url": "assets/images/course/avatar/profile-teacher-1.jpg",
+    "bio": "Intermediate English writing specialist with years of teaching.",
+    "rating": 4.3,
+    "courses_count": 1
+  },
+  {
+    "id": 102,
+    "full_name": "Calvin Nunes",
+    "avatar_url": "assets/images/course/avatar/profile-teacher-4.jpg",
+    "bio": "Advanced vocabulary coach and professional English tutor.",
+    "rating": 4.6,
+    "courses_count": 1
+  },
+  {
+    "id": 102,
+    "full_name": "Athena May",
+    "avatar_url": "assets/images/course/avatar/profile-teacher-5.jpg",
+    "bio": "Specialist in public speaking and presentations in English.",
+    "rating": 4.8,
+    "courses_count": 1
+  },
+  {
+    "id": 101,
+    "full_name": "Lovely Cruz",
+    "avatar_url": "assets/images/course/avatar/profile-teacher-6.jpg",
+    "bio": "Business English communication expert for professionals.",
+    "rating": 4.9,
+    "courses_count": 1
+  }
+]

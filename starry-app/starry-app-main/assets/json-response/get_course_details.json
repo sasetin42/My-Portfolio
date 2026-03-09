@@ -1,0 +1,19 @@
+{
+  "id": 1,
+  "title": "English Grammar",
+  "description": "Basics of English grammar and composition.",
+  "capacity": 30,
+  "enrolled_count": 30,
+  "status": "full",
+  "price": 49.99,
+  "currency": "USD",
+  "teacher": {
+    "id": 101,
+    "name": "Mr. John Smith",
+    "email": "john.smith@example.com"
+  },
+  "schedule": {
+    "start_date": "2025-02-01",
+    "end_date": "2025-05-30"
+  }
+}
