@@ -1,0 +1,129 @@
+[
+  {
+    "course_id": 1,
+    "title": "English Grammar Basics",
+    "description": "Learn essential grammar rules and improve sentence construction.",
+    "level": "beginner",
+    "teacher": {
+      "id": 101,
+      "full_name": "John Smith",
+      "avatar_url": "assets/images/course/avatar/profile-teacher-2.jpg"
+    },
+    "header_url": "assets/images/course/background-header/header-arts-1.jpg",
+    "capacity": 20,
+    "enrolled_count": 5,
+    "status": "open",
+    "price": 49.99,
+    "currency": "points",
+    "schedules": [
+      "2026-02-01T10:00:00",
+      "2026-02-03T14:00:00",
+      "2026-02-05T09:00:00"
+    ]
+  },
+  {
+    "course_id": 2,
+    "title": "Conversational English",
+    "description": "Practice daily conversations and improve spoken English.",
+    "level": "beginner",
+    "teacher": {
+      "id": 102,
+      "full_name": "Aldrin Pasno",
+      "avatar_url": "assets/images/course/avatar/profile-teacher-3.jpg"
+    },
+    "header_url": "assets/images/course/background-header/header-arts-2.png",
+    "capacity": 25,
+    "enrolled_count": 12,
+    "status": "open",
+    "price": 39.99,
+    "currency": "points",
+    "schedules": [
+      "2026-02-02T11:00:00",
+      "2026-02-04T15:00:00"
+    ]
+  },
+  {
+    "course_id": 3,
+    "title": "Intermediate English Writing",
+    "description": "Improve writing skills with structured lessons and exercises.",
+    "level": "intermediate",
+    "teacher": {
+      "id": 101,
+      "full_name": "Mr. Jay Cruz",
+      "avatar_url": "assets/images/course/avatar/profile-teacher-1.jpg"
+    },
+    "header_url": "assets/images/course/background-header/header-arts-3.jpg",
+    "capacity": 20,
+    "enrolled_count": 10,
+    "status": "open",
+    "price": 59.99,
+    "currency": "points",
+    "schedules": [
+      "2026-02-06T10:00:00",
+      "2026-02-08T13:00:00"
+    ]
+  },
+  {
+    "course_id": 4,
+    "title": "Advanced English Vocabulary",
+    "description": "Expand vocabulary for academic and professional communication.",
+    "level": "advanced",
+    "teacher": {
+      "id": 102,
+      "full_name": "Calvin Nunes",
+      "avatar_url": "assets/images/course/avatar/profile-teacher-4.jpg"
+    },
+    "header_url": "assets/images/course/background-header/header-math.jpg",
+    "capacity": 20,
+    "enrolled_count": 8,
+    "status": "open",
+    "price": 54.99,
+    "currency": "points",
+    "schedules": [
+      "2026-02-07T09:00:00",
+      "2026-02-09T14:30:00"
+    ]
+  },
+  {
+    "course_id": 5,
+    "title": "English for Presentations",
+    "description": "Learn how to confidently present in English in front of an audience.",
+    "level": "advanced",
+    "teacher": {
+      "id": 102,
+      "full_name": "Athena May",
+      "avatar_url": "assets/images/course/avatar/profile-teacher-5.jpg"
+    },
+    "header_url": "assets/images/course/background-header/header-communication.jpg",
+    "capacity": 15,
+    "enrolled_count": 6,
+    "status": "open",
+    "price": 69.99,
+    "currency": "points",
+    "schedules": [
+      "2026-02-10T10:00:00",
+      "2026-02-12T16:00:00"
+    ]
+  },
+  {
+    "course_id": 6,
+    "title": "Business English Communication",
+    "description": "Master professional communication used in business environments.",
+    "level": "advanced",
+    "teacher": {
+      "id": 101,
+      "full_name": "Lovely Cruz",
+      "avatar_url": "assets/images/course/avatar/profile-teacher-6.jpg"
+    },
+    "header_url": "assets/images/course/background-header/header-physical-education.jpg",
+    "capacity": 15,
+    "enrolled_count": 9,
+    "status": "open",
+    "price": 74.99,
+    "currency": "points",
+    "schedules": [
+      "2026-02-11T11:00:00",
+      "2026-02-13T15:00:00"
+    ]
+  }
+]
